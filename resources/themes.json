@@ -1,0 +1,301 @@
+{
+  "schemaVersion": 1,
+  "themes": [
+    {
+      "id": "modern",
+      "name": "Современный (Modern)",
+      "shortLabel": "Модерн",
+      "styleMode": "modern",
+      "palette": {
+        "backgroundTop": "#16284F",
+        "backgroundBottom": "#2B5EA3",
+        "ground": "#10203E",
+        "groundAccent": "#38BDF8",
+        "blockBase": "#F8FAFC",
+        "blockDetail": "#60A5FA",
+        "outline": "#0F172A",
+        "glow": "#7DD3FC",
+        "hazard": "#FB7185",
+        "interactive": "#FBBF24",
+        "portal": "#34D399",
+        "deco": "#93C5FD"
+      },
+      "effects": {
+        "glowIntensity": 28,
+        "outlineWidth": 3,
+        "detailDensity": 65,
+        "cornerRadius": 6,
+        "blending": false,
+        "animatedPulse": true,
+        "ambientParticles": true,
+        "objectOpacity": 100
+      },
+      "gdMapping": {
+        "gdBlockId": 211,
+        "gdDetailId": 917,
+        "gdSpikeId": 8,
+        "gdSawId": 88,
+        "gdGlowId": 505
+      }
+    },
+    {
+      "id": "neon",
+      "name": "Неоновый (Neon)",
+      "shortLabel": "Неон",
+      "styleMode": "neon",
+      "palette": {
+        "backgroundTop": "#0A071A",
+        "backgroundBottom": "#1F113B",
+        "ground": "#070512",
+        "groundAccent": "#22D3EE",
+        "blockBase": "#111026",
+        "blockDetail": "#22D3EE",
+        "outline": "#22D3EE",
+        "glow": "#E879F9",
+        "hazard": "#F43F5E",
+        "interactive": "#FACC15",
+        "portal": "#38BDF8",
+        "deco": "#A855F7"
+      },
+      "effects": {
+        "glowIntensity": 88,
+        "outlineWidth": 2.5,
+        "detailDensity": 80,
+        "cornerRadius": 3,
+        "blending": true,
+        "animatedPulse": true,
+        "ambientParticles": true,
+        "objectOpacity": 96
+      },
+      "gdMapping": {
+        "gdBlockId": 1,
+        "gdDetailId": 1011,
+        "gdSpikeId": 103,
+        "gdSawId": 88,
+        "gdGlowId": 1012
+      }
+    },
+    {
+      "id": "tech",
+      "name": "Техно / Индастриал",
+      "shortLabel": "Техно",
+      "styleMode": "tech",
+      "palette": {
+        "backgroundTop": "#161B22",
+        "backgroundBottom": "#262F3B",
+        "ground": "#11151B",
+        "groundAccent": "#F59E0B",
+        "blockBase": "#2F3947",
+        "blockDetail": "#4B5A6E",
+        "outline": "#0B0E14",
+        "glow": "#F59E0B",
+        "hazard": "#F59E0B",
+        "interactive": "#FB923C",
+        "portal": "#38BDF8",
+        "deco": "#64748B"
+      },
+      "effects": {
+        "glowIntensity": 36,
+        "outlineWidth": 3,
+        "detailDensity": 95,
+        "cornerRadius": 1,
+        "blending": false,
+        "animatedPulse": false,
+        "ambientParticles": false,
+        "objectOpacity": 100
+      },
+      "gdMapping": {
+        "gdBlockId": 117,
+        "gdDetailId": 675,
+        "gdSpikeId": 39,
+        "gdSawId": 89,
+        "gdGlowId": 505
+      }
+    },
+    {
+      "id": "retro",
+      "name": "Ретро-сетка (Wireframe)",
+      "shortLabel": "Ретро",
+      "styleMode": "retro",
+      "palette": {
+        "backgroundTop": "#08120E",
+        "backgroundBottom": "#0F241C",
+        "ground": "#050C09",
+        "groundAccent": "#34D399",
+        "blockBase": "#0C1F17",
+        "blockDetail": "#10B981",
+        "outline": "#6EE7B7",
+        "glow": "#34D399",
+        "hazard": "#FB7185",
+        "interactive": "#FDE047",
+        "portal": "#2DD4BF",
+        "deco": "#059669"
+      },
+      "effects": {
+        "glowIntensity": 48,
+        "outlineWidth": 2,
+        "detailDensity": 75,
+        "cornerRadius": 0,
+        "blending": true,
+        "animatedPulse": true,
+        "ambientParticles": false,
+        "objectOpacity": 100
+      },
+      "gdMapping": {
+        "gdBlockId": 5,
+        "gdDetailId": 690,
+        "gdSpikeId": 8,
+        "gdSawId": 99,
+        "gdGlowId": 1012
+      }
+    },
+    {
+      "id": "art",
+      "name": "Арт-закат (Sunset Art)",
+      "shortLabel": "Арт",
+      "styleMode": "art",
+      "palette": {
+        "backgroundTop": "#3B1E4A",
+        "backgroundBottom": "#E06D53",
+        "ground": "#24142E",
+        "groundAccent": "#FDBA74",
+        "blockBase": "#331E3E",
+        "blockDetail": "#7A385C",
+        "outline": "#1A0F21",
+        "glow": "#FDBA74",
+        "hazard": "#F43F5E",
+        "interactive": "#FDE68A",
+        "portal": "#F9A8D4",
+        "deco": "#C25975"
+      },
+      "effects": {
+        "glowIntensity": 62,
+        "outlineWidth": 2,
+        "detailDensity": 70,
+        "cornerRadius": 4,
+        "blending": true,
+        "animatedPulse": true,
+        "ambientParticles": true,
+        "objectOpacity": 98
+      },
+      "gdMapping": {
+        "gdBlockId": 211,
+        "gdDetailId": 1756,
+        "gdSpikeId": 1715,
+        "gdSawId": 678,
+        "gdGlowId": 1888
+      }
+    },
+    {
+      "id": "space",
+      "name": "Космос / Эфир (Glow)",
+      "shortLabel": "Космос",
+      "styleMode": "space",
+      "palette": {
+        "backgroundTop": "#060B19",
+        "backgroundBottom": "#172554",
+        "ground": "#040812",
+        "groundAccent": "#60A5FA",
+        "blockBase": "#0F1B3D",
+        "blockDetail": "#3B82F6",
+        "outline": "#93C5FD",
+        "glow": "#60A5FA",
+        "hazard": "#F472B6",
+        "interactive": "#E0F2FE",
+        "portal": "#818CF8",
+        "deco": "#38BDF8"
+      },
+      "effects": {
+        "glowIntensity": 82,
+        "outlineWidth": 2,
+        "detailDensity": 85,
+        "cornerRadius": 5,
+        "blending": true,
+        "animatedPulse": true,
+        "ambientParticles": true,
+        "objectOpacity": 88
+      },
+      "gdMapping": {
+        "gdBlockId": 211,
+        "gdDetailId": 918,
+        "gdSpikeId": 1715,
+        "gdSawId": 88,
+        "gdGlowId": 1012
+      }
+    },
+    {
+      "id": "nature",
+      "name": "Природа / Руины",
+      "shortLabel": "Природа",
+      "styleMode": "nature",
+      "palette": {
+        "backgroundTop": "#1A302B",
+        "backgroundBottom": "#3D6354",
+        "ground": "#16241F",
+        "groundAccent": "#65A30D",
+        "blockBase": "#4B554D",
+        "blockDetail": "#6B786D",
+        "outline": "#1E2620",
+        "glow": "#A3E635",
+        "hazard": "#DC2626",
+        "interactive": "#FACC15",
+        "portal": "#4ADE80",
+        "deco": "#4D7C0F"
+      },
+      "effects": {
+        "glowIntensity": 18,
+        "outlineWidth": 3,
+        "detailDensity": 90,
+        "cornerRadius": 4,
+        "blending": false,
+        "animatedPulse": false,
+        "ambientParticles": true,
+        "objectOpacity": 100
+      },
+      "gdMapping": {
+        "gdBlockId": 40,
+        "gdDetailId": 162,
+        "gdSpikeId": 144,
+        "gdSawId": 187,
+        "gdGlowId": 505
+      }
+    },
+    {
+      "id": "minimal",
+      "name": "Минимализм (Layout+)",
+      "shortLabel": "Минимал",
+      "styleMode": "minimal",
+      "palette": {
+        "backgroundTop": "#E2E8F0",
+        "backgroundBottom": "#CBD5E1",
+        "ground": "#1E293B",
+        "groundAccent": "#0F172A",
+        "blockBase": "#FFFFFF",
+        "blockDetail": "#94A3B8",
+        "outline": "#0F172A",
+        "glow": "#64748B",
+        "hazard": "#DC2626",
+        "interactive": "#D97706",
+        "portal": "#0284C7",
+        "deco": "#94A3B8"
+      },
+      "effects": {
+        "glowIntensity": 0,
+        "outlineWidth": 2,
+        "detailDensity": 35,
+        "cornerRadius": 2,
+        "blending": false,
+        "animatedPulse": false,
+        "ambientParticles": false,
+        "objectOpacity": 100
+      },
+      "gdMapping": {
+        "gdBlockId": 211,
+        "gdDetailId": 1,
+        "gdSpikeId": 8,
+        "gdSawId": 88,
+        "gdGlowId": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "geode": "v6.0.0",
+  "gd": {
+    "win": "2.2091",
+    "android": "2.2091",
+    "mac": "2.2091",
+    "ios": "2.2091"
+  },
+  "id": "autodeco.theme-styler",
+  "name": "AutoDeco",
+  "version": "v1.0.0",
+  "developer": "GDCreator",
+  "description": "Автоматически меняет стиль декора, цвета, обводки, свечение и ID объектов уровня под выбранную тему прямо в редакторе Geometry Dash.",
+  "repository": "",
+  "dependencies": {
+    "geode.node-ids": ">=v1.18.0"
+  },
+  "resources": {
+    "files": [
+      "resources/themes.json"
+    ]
+  },
+  "tags": [
+    "editor",
+    "utility",
+    "customization"
+  ],
+  "settings": {
+    "default-theme": {
+      "name": "Тема по умолчанию",
+      "description": "Какой стиль декора выбирать при открытии окна AutoDeco.",
+      "type": "string",
+      "default": "modern",
+      "one-of": [
+        "modern",
+        "neon",
+        "tech",
+        "retro",
+        "art",
+        "space",
+        "nature",
+        "minimal"
+      ]
+    },
+    "save-undo-snapshot": {
+      "name": "Сохранять снимок для отката",
+      "description": "Запоминает исходные цвета и ID объектов перед применением темы.",
+      "type": "bool",
+      "default": true
+    },
+    "recolor-background": {
+      "name": "Перекрашивать фон уровня",
+      "description": "Автоматически обновляет цветовой канал BG (1000).",
+      "type": "bool",
+      "default": true
+    },
+    "recolor-ground": {
+      "name": "Перекрашивать пол и линию",
+      "description": "Автоматически обновляет каналы G1 (1001) и Line (1004).",
+      "type": "bool",
+      "default": true
+    },
+    "spawn-glow-objects": {
+      "name": "Добавлять объекты свечения",
+      "description": "Создаёт лёгкий glow-слой вокруг блоков, если у темы высокая яркость свечения.",
+      "type": "bool",
+      "default": true
+    }
+  }
+}
