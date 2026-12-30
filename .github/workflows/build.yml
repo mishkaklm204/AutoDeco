@@ -1,0 +1,15 @@
+name: Build Geode Mod
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    uses: geode-sdk/build-geode-mod/.github/workflows/multi-platform.yml@main
+    with:
+      target:
+        - Win64
+        - Android64
+      geode: v6.0.0
