@@ -164,7 +164,7 @@ bool ThemeEngine::matchesScope(GameObject* obj, ApplyOptions const& options) con
         case ScopeMode::Selected:
             return obj->m_isSelected;
         case ScopeMode::Group:
-            return obj->m_groups && obj->m_groups->contains(options.targetGroupId);
+            return obj->m_groups && std::find(obj->m_groups->begin(), obj->m_groups->end(), options.targetGroupId) != obj->m_groups->end();
     }
     return true;
 }
@@ -194,7 +194,7 @@ bool ThemeEngine::isCategoryEnabled(GameObject* obj, ApplyOptions const& options
         case GameObjectType::CubePortal:
         case GameObjectType::BallPortal:
         case GameObjectType::UfoPortal:
-        case GameObjectType::DartPortal:
+        case GameObjectType::WavePortal:
         case GameObjectType::RobotPortal:
         case GameObjectType::SpiderPortal:
             return options.stylePortals;
@@ -317,7 +317,7 @@ int ThemeEngine::applyTheme(
             case GameObjectType::CubePortal:
             case GameObjectType::BallPortal:
             case GameObjectType::UfoPortal:
-            case GameObjectType::DartPortal:
+            case GameObjectType::WavePortal:
             case GameObjectType::RobotPortal:
             case GameObjectType::SpiderPortal:
                 targetBase = CH_PORTAL;
