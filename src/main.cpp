@@ -6,13 +6,15 @@
 using namespace geode::prelude;
 using namespace autodeco;
 
-class AutoDecoPopup : public geode::Popup<LevelEditorLayer*> {
+class AutoDecoPopup : public geode::Popup {
 protected:
     LevelEditorLayer* m_editor = nullptr;
     std::string m_selectedThemeId;
     ScopeMode m_scope = ScopeMode::All;
 
-    bool setup(LevelEditorLayer* editor) override {
+    bool init(LevelEditorLayer* editor) {
+        if (!Popup::init(380.f, 240.f)) return false;
+
         m_editor = editor;
         m_selectedThemeId = Mod::get()->getSettingValue<std::string>("default-theme");
 
@@ -146,7 +148,7 @@ protected:
 public:
     static AutoDecoPopup* create(LevelEditorLayer* editor) {
         auto* ret = new AutoDecoPopup();
-        if (ret && ret->initAnchored(380.f, 240.f, editor)) {
+        if (ret && ret->init(editor)) {
             ret->autorelease();
             return ret;
         }
